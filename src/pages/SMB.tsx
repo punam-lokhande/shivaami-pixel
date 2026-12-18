@@ -8,6 +8,7 @@ import {
   Camera, Cpu, Battery, Sparkles
 } from "lucide-react";
 import ShivaamiAdvantage from "@/components/ShivaamiAdvantage";
+import { getPhoneBySlug } from "@/data/phones";
 import { Button } from "@/components/ui/button";
 import heroTeamImg from "@/assets/smb-hero-team.jpg";
 import {
@@ -148,7 +149,7 @@ const SMB = () => {
                 <span className="text-gradient">Make Sure Their Tools Are Too.</span>
               </motion.h1>
               <motion.p initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.25 }} className="mt-4 max-w-lg text-sm text-muted-foreground leading-relaxed sm:text-base md:text-lg mx-auto md:mx-0">
-                Give every employee a phone that works as hard as they do, with AI built in, security out of the box, and zero setup needed. Starting at <span className="font-bold text-foreground">&#8377;41,525 + GST</span>.
+                Give every employee a phone that works as hard as they do, with AI built in, security out of the box, and zero setup needed. Starting at <span className="font-bold text-foreground">&#8377;47,457 + GST</span>.
               </motion.p>
               <motion.div initial={{ opacity: 0, y: 15 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.35 }} className="mt-5 sm:mt-6 flex flex-col sm:flex-row justify-center md:justify-start gap-3">
                 <Link to="/enquire">
@@ -234,8 +235,8 @@ const SMB = () => {
           <motion.div {...fadeUp} className="text-center mb-10 sm:mb-14">
             <h2 className="text-2xl sm:text-3xl font-bold text-foreground">The Right Pixel for Every Role in Your Team</h2>
           </motion.div>
-          <div className="grid gap-5 sm:gap-6 grid-cols-1 sm:grid-cols-2 lg:grid-cols-5">
-            {roleRecommendations.map((item, i) => (
+          <div className="grid gap-5 sm:gap-6 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
+            {roleRecommendations.filter((item) => getPhoneBySlug(item.slug)).map((item, i) => (
               <motion.div
                 key={item.model}
                 initial={{ opacity: 0, y: 30 }}

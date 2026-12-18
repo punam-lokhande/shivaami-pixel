@@ -10,17 +10,6 @@ import pixel11ProObsidian from "@/assets/pixel-11-pro-obsidian.png";
 import pixel11ProFoldOlive from "@/assets/pixel-11-pro-fold-olive.png";
 
 
-import pixel10 from "@/assets/pixel-10.png";
-import pixel10Pro from "@/assets/pixel-10-pro.jpg"; // kept import for potential future use
-import pixel10Frost from "@/assets/pixel-10-frost.png";
-import pixel10Indigo from "@/assets/pixel-10-indigo.webp";
-import pixel10Lemongrass from "@/assets/pixel-10-lemongrass.png";
-import pixel10Obsidian from "@/assets/pixel-10-obsidian.png";
-import pixel10ProXl from "@/assets/pixel-10-pro-xl.png";
-import pixel10ProXlJade from "@/assets/pixel-10-pro-xl-jade.png";
-import pixel10ProXlMoonstone from "@/assets/pixel-10-pro-xl-moonstone.png";
-import pixel10ProXlObsidian from "@/assets/pixel-10-pro-xl-obsidian.png";
-import pixel10ProXlPorcelain from "@/assets/pixel-10-pro-xl-porcelain.png";
 import pixel10a from "@/assets/pixel-10a.png";
 import pixel10aBerry from "@/assets/pixel-10a-berry.webp";
 import pixel10aFog from "@/assets/pixel-10a-fog.webp";
@@ -256,7 +245,7 @@ export const phones: Phone[] = [
     name: "Google Pixel 10a",
     slug: "pixel-10a",
     externalUrl: "https://www.shivaami.com/shop/product/google-pixel-10a-256gb-ai-smartphone-for-business/",
-    price: 48999,
+    price: 55999,
     gstRate: 18,
     shortDesc: "The real deal. Built for real life — powered by Google AI.",
     description:
@@ -290,84 +279,7 @@ export const phones: Phone[] = [
     rating: 4.7,
     reviews: 2340,
   },
-  {
-    id: "pixel-10",
-    name: "Google Pixel 10",
-    slug: "pixel-10",
-    externalUrl: "https://www.shivaami.com/shop/product/google-pixel-10-256gb-phone/",
-    price: 66999,
-    gstRate: 18,
-    shortDesc: "Do spectacular things, every day. All-new telephoto lens.",
-    description:
-      "Google Pixel 10 brings the most refined Pixel experience yet. With a new 5x telephoto lens, Tensor G5 chip, Gemini AI assistant, and twice the durability of Pixel 8 — it's all the essentials and more of the extras.",
-    image: pixel10Frost,
-    color: "Frost",
-    colors: [
-      { name: "Frost", hex: "#D6DFEF", image: pixel10Frost },
-      { name: "Indigo", hex: "#3366FF", image: pixel10Indigo },
-      { name: "Lemongrass", hex: "#C8E66B", image: pixel10Lemongrass },
-      { name: "Obsidian", hex: "#4A4A4A", image: pixel10Obsidian },
-    ],
-    category: "flagship",
-    specs: {
-      display: '6.3" Actua OLED, 120Hz',
-      camera: "48MP wide + 13MP ultrawide + 10.8MP 5x telephoto",
-      battery: "24+ hours, fast charging",
-      processor: "Google Tensor G5",
-      ram: "12 GB",
-      storage: "256 GB",
-      os: "Android 16",
-      ai: "Gemini built-in",
-    },
-    features: [
-      "5x Telephoto lens (NEW)",
-      "Camera Coach",
-      "Circle to Search",
-      "Pixelsnap Wireless Charging",
-      "2x more durable than Pixel 8",
-      "7 years of updates",
-    ],
-    rating: 4.8,
-    reviews: 2156,
-  },
-  {
-    id: "pixel-10-pro-xl",
-    name: "Google Pixel 10 Pro XL",
-    slug: "pixel-10-pro-xl",
-    externalUrl: "https://www.shivaami.com/shop/product/google-pixel-10-pro-xl-256gb/",
-    price: 109999,
-    gstRate: 18,
-    shortDesc: "Maximum screen, maximum power — the ultimate Pro experience.",
-    description:
-      "Pixel 10 Pro XL is the ultimate Pixel smartphone with a massive 6.8\" Super Actua display. Featuring the same pro-grade triple camera, 100x Pro Zoom, 8K video, and Tensor G5 — in a larger, more immersive form.",
-    image: pixel10ProXlMoonstone,
-    color: "Moonstone",
-    colors: [
-      { name: "Moonstone", hex: "#8E9AAB", image: pixel10ProXlMoonstone },
-      { name: "Obsidian", hex: "#2D2D2D", image: pixel10ProXlObsidian },
-    ],
-    category: "flagship",
-    specs: {
-      display: '6.8" Super Actua OLED, 120Hz',
-      camera: "50MP wide + 48MP ultrawide + 48MP 5x telephoto",
-      battery: "24+ hours, fast + wireless charging",
-      processor: "Google Tensor G5",
-      ram: "16 GB",
-      storage: "256 GB",
-      os: "Android 16",
-      ai: "Gemini Advanced + Google AI Pro",
-    },
-    features: [
-      "Pro Zoom up to 100x",
-      "8K Video recording",
-      "Night Sight Video",
-      "Video Boost",
-      "Magic Cue AI",
-      "7 years of updates",
-    ],
-    rating: 4.9,
-    reviews: 3241,
-  },
+
 ];
 
 export const getPhoneBySlug = (slug: string) =>

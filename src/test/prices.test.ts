@@ -1,9 +1,9 @@
 import { describe, it, expect } from "vitest";
-import { phones, formatPrice } from "@/data/phones";
+import { phones, formatPrice, getPhoneBySlug } from "@/data/phones";
 
 // Prices shown on the site are the final amounts, already including 18% GST.
 const expected: Record<string, number> = {
-  "pixel-10a": 48999,
+  "pixel-10a": 55999,
   "pixel-11": 74999,
   "pixel-11-pro": 101999,
   "pixel-11-pro-xl": 115999,
@@ -39,7 +39,12 @@ describe("GST-inclusive prices", () => {
   });
 
   it("formats prices as GST-inclusive rupee amounts", () => {
-    expect(formatPrice(48999)).toBe("₹48,999");
+    expect(formatPrice(55999)).toBe("₹55,999");
     expect(formatPrice(163999)).toBe("₹1,63,999");
+  });
+
+  it.each(["pixel-10", "pixel-10-pro-xl"])("removes %s from the catalog and detail lookup", (slug) => {
+    expect(phones.some((phone) => phone.slug === slug)).toBe(false);
+    expect(getPhoneBySlug(slug)).toBeUndefined();
   });
 });
